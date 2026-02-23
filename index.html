@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>BLUE | BLACK | WHITE • CUR(CUR) THEME</title>
+    <!-- Font Awesome 6 (free) -->
+     <!-- Three.js for 3D Earth -->
+<script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.128.0/build/three.module.js"
+        }
+    }
+</script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="wrapper header-inner">
+            <div class="logo">
+                <h2>⫸ BLK<span>//BLUE</span>WHITE</h2>
+            </div>
+            <!-- desktop navigation -->
+            <nav class="nav-menu">
+                <a href="#">HOME</a>
+                <a href="#">SHOP</a>
+                <a href="#">CATEGORIES</a>
+                <a href="#">SALE</a>
+                <a href="#">CONTACT</a>
+            </nav>
+            <div class="nav-icons">
+                <i class="fas fa-search"></i>
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+            <!-- fixed mobile menu toggle (checkbox method) -->
+            <label for="mobile-menu-checkbox" class="mobile-nav-toggle"><i class="fas fa-bars"></i> </label>
+        </div>
+    </header>
+
+    <!-- hidden checkbox + fixed drawer -->
+<!-- hidden checkbox + fixed drawer -->
+<input type="checkbox" id="mobile-menu-checkbox" hidden>
+<div class="mobile-menu-drawer">
+    <a href="#"><i class="fas fa-home"></i> HOME</a>
+    <a href="#"><i class="fas fa-store"></i> SHOP</a>
+    <a href="#"><i class="fas fa-tags"></i> CATEGORIES</a>
+    <a href="#"><i class="fas fa-fire"></i> SALE</a>
+    <a href="#"><i class="fas fa-envelope"></i> CONTACT</a>
+    <a href="#"><i class="fas fa-search"></i> SEARCH</a>
+</div>
+
+    <main class="wrapper">
+        <!-- hero slider with many photos -->
+        <section class="hero">
+            <div class="slider-container cur-corner">
+                <div class="slider-track">
+                    <div class="slide slide1">
+                        <div class="slide-content">
+                            <h2>WIRELESS PURE</h2>
+                            <p>Deep blue sound · white elegance</p>
+                            <button class="curved-btn">discover →</button>
+                        </div>
+                    </div>
+                    <div class="slide slide2">
+                        <div class="slide-content">
+                            <h2>PREMIUM WATCH</h2>
+                            <p>black titanium · blue horizon</p>
+                            <button class="curved-btn">shop now</button>
+                        </div>
+                    </div>
+                    <div class="slide slide3">
+                        <div class="slide-content">
+                            <h2>SNEAKERS BLUE</h2>
+                            <p>limited white/blue/black</p>
+                            <button class="curved-btn">explore</button>
+                        </div>
+                    </div>
+                    <div class="slide slide4">
+                        <div class="slide-content">
+                            <h2>MINIMAL BAG</h2>
+                            <p>deep blue · structured</p>
+                            <button class="curved-btn">collection</button>
+                        </div>
+                    </div>
+                    <div class="slide slide5">
+                        <div class="slide-content">
+                            <h2>MODERN LAMP</h2>
+                            <p>blueprint of light</p>
+                            <button class="curved-btn">buy now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- categories -->
+        <div class="section-title">SHOP BY CATEGORY</div>
+        <div class="category-grid">
+            <div class="category-card cur-corner">
+                <i class="fas fa-headphones"></i>
+                <h3>AUDIO</h3>
+                <p>headphones, speakers, mics</p>
+                <span class="small-text">13 items</span>
+            </div>
+            <div class="category-card cur-corner">
+                <i class="fas fa-clock"></i>
+                <h3>WATCHES</h3>
+                <p>smart & classic</p>
+                <span class="small-text">9 items</span>
+            </div>
+            <div class="category-card cur-corner">
+                <i class="fas fa-shoe-prints"></i>
+                <h3>FOOTWEAR</h3>
+                <p>sneakers, boots</p>
+                <span class="small-text">21 items</span>
+            </div>
+            <div class="category-card cur-corner">
+                <i class="fas fa-bag-shopping"></i>
+                <h3>BAGS</h3>
+                <p>backpacks, totes</p>
+                <span class="small-text">16 items</span>
+            </div>
+            <div class="category-card cur-corner">
+                <i class="fas fa-lightbulb"></i>
+                <h3>HOME</h3>
+                <p>lamps, decor</p>
+                <span class="small-text">24 items</span>
+            </div>
+        </div>
+
+        <!-- featured products (all products with categories) -->
+        <div class="section-title">ALL PRODUCTS</div>
+        <div class="products-grid">
+            <!-- product 1 -->
+            <div class="product-card">
+                <div class="product-img prod1"></div>
+                <div class="product-info">
+                    <span class="product-cat">AUDIO</span>
+                    <h4>Blue Aether Buds</h4>
+                    <span class="price">$79</span>
+                    <div class="small-text">white charging case</div>
+                </div>
+            </div>
+            <!-- product 2 -->
+            <div class="product-card">
+                <div class="product-img prod2"></div>
+                <div class="product-info">
+                    <span class="product-cat">WATCHES</span>
+                    <h4>Midnight Chrono</h4>
+                    <span class="price">$249</span>
+                    <div class="small-text">black mesh strap</div>
+                </div>
+            </div>
+            <!-- product 3 -->
+            <div class="product-card">
+                <div class="product-img prod3"></div>
+                <div class="product-info">
+                    <span class="product-cat">FOOTWEAR</span>
+                    <h4>Cloud Runners</h4>
+                    <span class="price">$129</span>
+                    <div class="small-text">blue/white limited</div>
+                </div>
+            </div>
+            <!-- product 4 -->
+            <div class="product-card">
+                <div class="product-img prod4"></div>
+                <div class="product-info">
+                    <span class="product-cat">ACCESSORIES</span>
+                    <h4>Onyx Sun</h4>
+                    <span class="price">$189</span>
+                    <div class="small-text">blue mirror lens</div>
+                </div>
+            </div>
+            <!-- product 5 -->
+            <div class="product-card">
+                <div class="product-img prod5"></div>
+                <div class="product-info">
+                    <span class="product-cat">HOME</span>
+                    <h4>Icicle LED</h4>
+                    <span class="price">$59</span>
+                    <div class="small-text">black/white base</div>
+                </div>
+            </div>
+            <!-- product 6 -->
+            <div class="product-card">
+                <div class="product-img prod6"></div>
+                <div class="product-info">
+                    <span class="product-cat">BAGS</span>
+                    <h4>Navy Weekender</h4>
+                    <span class="price">$89</span>
+                    <div class="small-text">water resistant</div>
+                </div>
+            </div>
+            <!-- product 7 -->
+            <div class="product-card">
+                <div class="product-img prod7"></div>
+                <div class="product-info">
+                    <span class="product-cat">AUDIO</span>
+                    <h4>BLK/WHITE PODS</h4>
+                    <span class="price">$49</span>
+                    <div class="small-text">noise isolating</div>
+                </div>
+            </div>
+            <!-- product 8 -->
+            <div class="product-card">
+                <div class="product-img prod8"></div>
+                <div class="product-info">
+                    <span class="product-cat">FURNITURE</span>
+                    <h4>Arc Floor Lamp</h4>
+                    <span class="price">$215</span>
+                    <div class="small-text">matte black / blue</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- small text extra line -->
+        <p style="text-align: right; font-size: 0.8rem; color: #1b3c5c; margin-top: 10px;">* all products marked with blue/black/white theme · limited availability</p>
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- ===== GLOBAL REACH SECTION ===== -->
+    <section class="global-section">
+        <div class="section-title">OUR GLOBAL REACH</div>
+        
+        <div class="global-stats">
+            <div class="stat-item">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Countries</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">250+</div>
+                <div class="stat-label">Stores</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">1M+</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Support</div>
+            </div>
+        </div>
+
+<div class="global-map">
+    <div class="map-image" id="earth-container">
+        <!-- 3D Earth will be rendered here -->
+        <div id="earth-canvas" style="width: 100%; height: 400px;"></div>
+    </div>
+    <div class="map-locations">
+        <div class="location-tag"><i class="fas fa-map-pin" style="color: #2a6fdb; margin-right: 8px;"></i> New York</div>
+        <div class="location-tag"><i class="fas fa-map-pin" style="color: #2a6fdb; margin-right: 8px;"></i> London</div>
+        <div class="location-tag"><i class="fas fa-map-pin" style="color: #2a6fdb; margin-right: 8px;"></i> Tokyo</div>
+        <div class="location-tag"><i class="fas fa-map-pin" style="color: #2a6fdb; margin-right: 8px;"></i> Sydney</div>
+        <div class="location-tag"><i class="fas fa-map-pin" style="color: #2a6fdb; margin-right: 8px;"></i> Paris</div>
+        <div class="location-tag"><i class="fas fa-map-pin" style="color: #2a6fdb; margin-right: 8px;"></i> Dubai</div>
+        <div class="location-tag"><i class="fas fa-map-pin" style="color: #2a6fdb; margin-right: 8px;"></i> Singapore</div>
+        <div class="location-tag"><i class="fas fa-map-pin" style="color: #2a6fdb; margin-right: 8px;"></i> Berlin</div>
+    </div>
+</div>
+    </section>
+
+    <!-- ===== USER REVIEWS SECTION ===== -->
+    <section class="reviews-section">
+        <div class="section-title">WHAT OUR CUSTOMERS SAY</div>
+        
+        <div class="reviews-slider">
+            <div class="reviews-track">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="review-content">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Amazing quality products! The blue theme collection is absolutely stunning. Fast shipping worldwide!"</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>New York, USA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="review-content">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Best customer service I've ever experienced. They went above and beyond to help me with my order."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4>Michael Chen</h4>
+                                <p>London, UK</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="review-content">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="review-text">"The products are exactly as described. Love the minimalist design and premium quality. Will buy again!"</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4>Emma Williams</h4>
+                                <p>Tokyo, Japan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 4 -->
+                <div class="review-card">
+                    <div class="review-content">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Fast delivery and beautiful packaging. The blue/black/white theme is my absolute favorite!"</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4>David Miller</h4>
+                                <p>Sydney, Australia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 5 (duplicate for smooth infinite scroll) -->
+                <div class="review-card">
+                    <div class="review-content">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Amazing quality products! The blue theme collection is absolutely stunning. Fast shipping worldwide!"</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>New York, USA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT FORM SECTION ===== -->
+    <section class="contact-section">
+        <div class="section-title">GET IN TOUCH</div>
+        
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Let's Connect</h3>
+                <p style="margin-bottom: 30px; color: #666;">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+                
+                <div class="contact-detail">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>123 Blue Street, Design District, NY 10001</p>
+                </div>
+                
+                <div class="contact-detail">
+                    <i class="fas fa-phone"></i>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+                
+                <div class="contact-detail">
+                    <i class="fas fa-envelope"></i>
+                    <p>hello@blueblackwhite.cur</p>
+                </div>
+                
+                <div class="contact-detail">
+                    <i class="fas fa-clock"></i>
+                    <p>Mon - Fri: 9:00 AM - 6:00 PM EST</p>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">SEND MESSAGE <i class="fas fa-paper-plane" style="margin-left: 8px;"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <!-- COMPLETE FOOTER -->
+    <footer>
+        <div class="wrapper">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h5>⫸ BLUE//BLACK</h5>
+                    <p>Minimal. Bold. Chromatic.</p>
+                    <p class="small-text-footer">since 2022 · designed for cur(cur) <br> #ffffff #0000aa #111111</p>
+                    <div class="social-icons">
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-x-twitter"></i>
+                        <i class="fab fa-pinterest"></i>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h5>SHOP</h5>
+                    <ul>
+                        <li><a href="#">All products</a></li>
+                        <li><a href="#">New arrivals</a></li>
+                        <li><a href="#">Best sellers</a></li>
+                        <li><a href="#">Sale %</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>CATEGORIES</h5>
+                    <ul>
+                        <li><a href="#">Audio</a> <span class="small-text-footer">(13)</span></li>
+                        <li><a href="#">Watches</a> <span class="small-text-footer">(9)</span></li>
+                        <li><a href="#">Footwear</a> <span class="small-text-footer">(21)</span></li>
+                        <li><a href="#">Bags</a> <span class="small-text-footer">(16)</span></li>
+                        <li><a href="#">Home</a> <span class="small-text-footer">(24)</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>CUSTOMER</h5>
+                    <ul>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                    <p class="small-text-footer" style="margin-top: 15px;">✉️ help@blueblackwhite.cur</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 BLUE BLACK WHITE theme — all rights reserved.  small print: vat included · shipping extra · 30-day return</p>
+                <p class="small-text-footer" style="margin-top: 6px;">privacy policy | terms of service | cookie settings | impressum</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- tiny spacer for fixed menu -->
+    <div style="height: 2px;"></div>
+
+
+
+
+
+
+    <!-- 3D Earth Script -->
+<script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'https://unpkg.com/three@0.128.0/examples/jsm/controls/OrbitControls.js';
+
+    // Initialize scene
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0b1a33); // Match your theme
+
+    // Initialize camera
+    const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 1000);
+    camera.position.set(0, 0, 15);
+
+    // Get container
+    const container = document.getElementById('earth-canvas');
+    
+    // Initialize renderer
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+    renderer.setSize(container.clientWidth, container.clientHeight);
+    renderer.setPixelRatio(window.devicePixelRatio);
+    container.appendChild(renderer.domElement);
+
+    // Add controls for rotation
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.05;
+    controls.autoRotate = true;
+    controls.autoRotateSpeed = 1.5;
+    controls.enableZoom = false;
+    controls.enablePan = false;
+    controls.maxPolarAngle = Math.PI / 2; // Restrict rotation
+    controls.minPolarAngle = 0;
+
+    // Create Earth
+    const earthGeometry = new THREE.SphereGeometry(5, 64, 64);
+    
+    // Load Earth texture
+    const textureLoader = new THREE.TextureLoader();
+    const earthTexture = textureLoader.load('https://threejs.org/examples/textures/planets/earth_atmos_2048.jpg');
+    
+    const earthMaterial = new THREE.MeshPhongMaterial({
+        map: earthTexture,
+        shininess: 5,
+        specular: new THREE.Color('grey')
+    });
+    
+    const earth = new THREE.Mesh(earthGeometry, earthMaterial);
+    scene.add(earth);
+
+    // Add clouds for extra effect (optional)
+    const cloudGeometry = new THREE.SphereGeometry(5.05, 64, 64);
+    const cloudTexture = textureLoader.load('https://threejs.org/examples/textures/planets/earth_clouds_1024.png');
+    const cloudMaterial = new THREE.MeshPhongMaterial({
+        map: cloudTexture,
+        transparent: true,
+        opacity: 0.3,
+        blending: THREE.AdditiveBlending,
+        side: THREE.DoubleSide
+    });
+    const clouds = new THREE.Mesh(cloudGeometry, cloudMaterial);
+    scene.add(clouds);
+
+    // Add lights
+    // Ambient light
+    const ambientLight = new THREE.AmbientLight(0x404060);
+    scene.add(ambientLight);
+
+    // Directional light (simulating sun)
+    const directionalLight = new THREE.DirectionalLight(0xffffff, 1.5);
+    directionalLight.position.set(5, 5, 10);
+    scene.add(directionalLight);
+
+    // Add a second light for better visibility
+    const backLight = new THREE.DirectionalLight(0x446688, 0.5);
+    backLight.position.set(-5, 0, -5);
+    scene.add(backLight);
+
+    // Add subtle stars background
+    const starsGeometry = new THREE.BufferGeometry();
+    const starsCount = 2000;
+    const starsPositions = new Float32Array(starsCount * 3);
+    
+    for (let i = 0; i < starsCount * 3; i += 3) {
+        starsPositions[i] = (Math.random() - 0.5) * 200;
+        starsPositions[i+1] = (Math.random() - 0.5) * 200;
+        starsPositions[i+2] = (Math.random() - 0.5) * 200;
+    }
+    
+    starsGeometry.setAttribute('position', new THREE.BufferAttribute(starsPositions, 3));
+    const starsMaterial = new THREE.PointsMaterial({color: 0xffffff, size: 0.2});
+    const stars = new THREE.Points(starsGeometry, starsMaterial);
+    scene.add(stars);
+
+    // Animation loop
+    function animate() {
+        requestAnimationFrame(animate);
+
+        // Rotate clouds slightly faster than earth
+        clouds.rotation.y += 0.0005;
+        
+        controls.update(); // for auto-rotate
+
+        renderer.render(scene, camera);
+    }
+
+    animate();
+
+    // Handle window resize
+    window.addEventListener('resize', onWindowResize, false);
+    
+    function onWindowResize() {
+        const width = container.clientWidth;
+        const height = container.clientHeight;
+        
+        renderer.setSize(width, height);
+        camera.aspect = width / height;
+        camera.updateProjectionMatrix();
+    }
+
+    // Initial resize
+    onWindowResize();
+</script>
+</body>
+</html>
